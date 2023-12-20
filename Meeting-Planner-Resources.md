@@ -94,6 +94,14 @@ If there are sessions of particular interest to you, we encourage you to express
 For information about good practices, proposing a session, and more, see:<br/>
    https://github.com/w3c/innovation-day-2024/
 
+----------------------
+Calendar
+
+* 29 February: Deadline for proposals
+* 1 March: Draft schedule announced
+* 8 March: Stable schedule announced
+* 12 March: W3C Innovation Day 2024
+
 Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20Innovation%20Day%202024%20Breakout%20sessions) with any questions about the organization of TPAC breakouts.
 
 With kind regards,<br/>
@@ -110,28 +118,28 @@ Ian and François
 
 Dear Chairs / Advisory Committee Representative / TPAC Registrants, 
 
-TPAC 2023 [1] is just 2 weeks away! If you plan to propose a
-breakout session (for Wednesday, 13 September), please do so before 
-3 September.
+TPAC 2023 [1] is just 2 weeks away! If you plan to propose a breakout session (for 12 March), please do so before 29 February.
 
-We have already received 46 proposals:<br/>
-   https://github.com/w3c/tpac2023-breakouts/issues
+We have already received N proposals:<br/>
+  https://github.com/w3c/innovation-day-2024/issues
 
 If any of those sessions are of particular interest to you, we encourage you to express support through GitHub emojis.
 
-We are currently planning for about 60 sessions. We plan to announce a draft breakout schedule around 7 September.
-
 For information about good practices, proposing a session, and more, see:<br/>
-   https://github.com/w3c/tpac2023-breakouts/
+  https://github.com/w3c/innovation-day-2024
 
-Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions) with any questions about the organization of TPAC breakouts.
+----------------------
+Calendar
 
-For other questions about TPAC, please write to <[w3t-tpregister@w3.org](mailto:w3t-tpregister@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions)>.
+* 29 February: Deadline for proposals
+* 1 March: Draft schedule announced
+* 8 March: Stable schedule announced
+* 12 March: W3C Innovation Day 2024
+
+Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20Innovation%20Day%202024%20Breakout%20sessions) with any questions about the organization of TPAC breakouts.
 
 With kind regards,<br/>
 Ian and François
-
-[1] https://www.w3.org/2023/09/TPAC/
 
 ## Draft breakout schedule available
 
