@@ -1,11 +1,11 @@
 # Calendar 
 
 * 12 January 2024
-  * [Call for Innovation Day Breakouts](#call-for-innovation-day-breakouts)
+  * [Call for Innovation Day Session Proposals](#call-for-innovation-day-session-proposals)
 * 5 February 2024
-  * [Reminder of Call for Innovation Day Breakouts](#reminder-of-call-for-innovation-day-breakouts)
+  * [Reminder of Call for Innovation Day Session Proposals](#reminder-of-call-for-innovation-day-session-proposals)
 * 26 February 2024
-  * [Second Reminder of Call for Innovation Day Breakouts](#second-reminder-of-call-for-innovation-day-breakouts)
+  * [Second Reminder of Call for Innovation Day Session Proposals](#second-reminder-of-call-for-innovation-day-session-proposals)
 * 29 February 2024
   * Deadline for submitting initial list of proposals.
 * 1 March 2024
@@ -23,10 +23,10 @@
 
 # Communications
 
-## Call for Innovation Day Breakouts
+## Call for Innovation Day Session Proposals
 **From**: Ian<br/>
 **Date**: 12 January 2024 <br/>
-**Subject**: Call for W3C Innovation Day 2024 Breakout Sessions<br/>
+**Subject**: Call for W3C Innovation Day 2024 Session Proposals<br/>
 
 Copies of this message will be sent as follows:
 * Ian: chairs@w3.org, w3t
