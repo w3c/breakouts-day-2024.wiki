@@ -2,15 +2,15 @@
 
 * 12 January 2024
   * [Call for Innovation Day Session Proposals](#call-for-innovation-day-session-proposals)
-* 5 February 2024
+* 5 February
   * [Reminder of Call for Innovation Day Session Proposals](#reminder-of-call-for-innovation-day-session-proposals)
-* 26 February 2024
+* 26 February
   * [Second Reminder of Call for Innovation Day Session Proposals](#second-reminder-of-call-for-innovation-day-session-proposals)
-* 29 February 2024
+* 29 February
   * Deadline for submitting initial list of proposals.
-* 1 March 2024
+* 1 March
   * Announce [Draft schedule available](#draft-schedule-available)
-* 8 March 2024
+* 8 March
   * Announce [Stable schedule available](#stable-schedule-available)
 * 11 March
   * Announce [Reminder about key session actions](#reminder-about-key-session-actions)
