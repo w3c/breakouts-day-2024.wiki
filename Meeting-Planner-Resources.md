@@ -142,36 +142,30 @@ With kind regards,<br/>
 Ian and François
 
 ## Draft breakout schedule available
-
-**Date**: 7 September 2023<br/>
-**Subject**: Draft schedule for TPAC 2023 breakout sessions<br/>
-**Bcc**: TPAC Breakout Session Chairs (Emails available via breakout repo tool)
+**Date**: 1 March 2024<br/>
+**Subject**: Draft schedule for W3C Innovation Day 2024<br/>
+**Bcc**: Session Chairs (Emails available via breakout repo tool)
 
 Dear TPAC Breakout Session Chairs,
 
-We're pleased to announce a DRAFT schedule for TPAC breakout sessions, available in multiple formats:
+We're pleased to announce a DRAFT schedule for W3C Innovation Day 2024 sessions, available in multiple formats:
 
-* Summary (as a grid in wide screens): https://www.w3.org/2023/09/TPAC/breakouts.html#grid<br/>
-* Detailed listing: https://www.w3.org/2023/09/TPAC/breakouts.html#intro
+* Summary (as a grid in wide screens): @@
+* Detailed listing: @@ 
 
-By 10 September (and as soon as you can), please:
- * Check the slot(s) assigned for your session. If you cannot live with it, please let us know.<br/>
- * If no session Chair will be in-person at TPAC, let us know by responding privately to this message.
+By 8 March (and as soon as you can), please check the slot(s) assigned for your session. If you cannot live with it, please let us know.
 
-By 13 September, please:
+By 12 March, please:
  * Prepare for your session:<br/>
    https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#preparation-for-the-session
- * Add to your GitHub session description any links to the agenda and/or slides. Please only add links to your session description. You can use an issue comment for agenda details (and link to it from the session description).
+ * Add agenda information (or a link to the agenda) to your GitHub session description.
 
-A slide template is available if you wish to use it:<br/>
-https://www.w3.org/2023/Talks/TPAC/Templates/
+----------------------
+Calendar
 
-Note: We have created several "tracks" for thematically related sessions. For a given track, no two sessions are scheduled in the same time slot, except where this cannot be avoided given the limited number of time slots.
-
-Upcoming schedule:
-* 11 September: Announcement of stable breakout calendar. Room name and Zoom information will be available in the TPAC breakout calendar.
-* 12 September: Announcement with reminder of key actions during your session
-* 13 September: Day of your session
+* 8 March: Stable schedule announced
+* 11 March: Announcement with reminder of key actions during your session
+* 12 March: W3C Innovation Day 2024
 
 Thanks again for leading a session!
 
