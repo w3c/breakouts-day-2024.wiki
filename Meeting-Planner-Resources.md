@@ -174,30 +174,23 @@ Ian and François
 
 ## Stable schedule available
 **From**: Ian<br/>
-**Date**: 11 September 2023<br/>
-**Subject**: Stable schedule for TPAC 2023 breakout sessions<br/>
-**Bcc**: Registrants (list available from big meetings info in database)
+**Date**: 8 March 2024<br/>
+**Subject**: Stable schedule for W3C Innovation Day sessions<br/>
 
-Dear TPAC registrants,
+Copies of this message will be sent as follows:
+* Ian: chairs@w3.org, w3t
+* Marcomm: w3c-ac-members, ab, tag
 
-We're pleased to announce a stable schedule for Wednesday TPAC breakout sessions, available in multiple formats:
+We're pleased to announce a stable schedule for W3C Innovation Day 2024, available in multiple formats:
 
-* Summary (alphabetical order or grid format depending on browser window width): https://www.w3.org/2023/09/TPAC/breakouts.html#grid<br/>
-* Detailed listing: https://www.w3.org/2023/09/TPAC/breakouts.html#intro
+* Summary (alphabetical order or grid format depending on browser window width): @@
+* Detailed listing: @@
 
-For session details (including room name and zoom information), please subscribe to the breakout session calendar,
+For session details (including room name and zoom information), please subscribe to the W3C Innovation Day 2024 calendar,
 which we will update in case of any changes:<br/>
-  https://www.w3.org/calendar/tpac2023/breakout-sessions/
+  @@
 
 Please do not share zoom links on social media (to avoid unwanted disruptions).
-
-Note: We have created several "tracks" for thematically related sessions. For a given track, no two sessions are scheduled in the same time slot, except where this cannot be avoided given the limited number of time slots.
-
-The timing of breaks and lunches is slightly different than other days of TPAC 2023, please see:<br/>
- https://www.w3.org/2023/09/TPAC/schedule.html#wednesday
-
-Please review this year's health rules for attendees:<br/>
-  https://www.w3.org/2023/09/TPAC/health.html
 
 With kind regards,<br/>
 Ian and François
