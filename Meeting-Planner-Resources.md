@@ -42,6 +42,12 @@ No registration for the event is required. Anyone with a W3C account may partici
 ----------------------
 Sessions
 
+For W3C Innovation Day we are soliciting two kinds of session proposals:
+* Deep dives (at most 50 minutes). We plan to schedule deep dive sessions in parallel (ideally, no more than 5 in parallel).
+* Raising awareness (at most 10 minutes). We plan to schedule raising awareness sessions serially in a single plenary session (with no other sessions in parallel). 
+
+The template for proposing a session will prompt you to pick one of the two types.
+
 To view proposed sessions:<br/>
    https://github.com/w3c/innovation-day-2024/issues
 
@@ -68,7 +74,7 @@ Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subj
 With kind regards,<br/>
 Ian and François
 
-## Reminder of Call for W3C Innovation Day Session Proposals
+## Reminder of Call for Innovation Day Session Proposals
 **Date**: 5 February 2024<br/>
 **Subject**: Reminder of Call for W3C Innovation Day 2024 Session Proposals (before 29 February)<br/>
 
@@ -93,12 +99,9 @@ Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subj
 With kind regards,<br/>
 Ian and François
 
-[1] https://www.w3.org/2023/09/TPAC/
-
-## Second Reminder of Call for TPAC Breakouts
-**From**: Ian<br/>
-**Date**: 28 August 2023<br/>
-**Subject**: Two Weeks Left to propose a TPAC Breakout Session<br/>
+## Second Reminder of Call for Innovation Day Session Proposals
+**Date**: 26 February 2024<br/>
+**Subject**: Three Days Left to propose a W3C Innovation Day Session<br/>
 **To**: chairs@w3.org
 
 > Other copies of this message:
