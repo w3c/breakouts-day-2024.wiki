@@ -141,7 +141,7 @@ Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subj
 With kind regards,<br/>
 Ian and François
 
-## Draft breakout schedule available
+## Draft schedule available
 **Date**: 1 March 2024<br/>
 **Subject**: Draft schedule for W3C Innovation Day 2024<br/>
 **Bcc**: Session Chairs (Emails available via breakout repo tool)
@@ -172,7 +172,7 @@ Thanks again for leading a session!
 With kind regards,<br/>
 Ian and François
 
-## Stable breakout schedule available
+## Stable schedule available
 **From**: Ian<br/>
 **Date**: 11 September 2023<br/>
 **Subject**: Stable schedule for TPAC 2023 breakout sessions<br/>
