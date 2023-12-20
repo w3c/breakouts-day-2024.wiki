@@ -9,3 +9,8 @@ Members of the W3C Community, specifically:
 * People participating in a WG, IG, CG, BG, and the TAG.
 * Advisory Board members.
 * The Board of Directors.
+
+# Who can participate
+
+Anyone with a W3C account.
+
