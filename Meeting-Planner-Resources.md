@@ -24,7 +24,6 @@
 # Communications
 
 ## Call for Innovation Day Session Proposals
-**From**: Ian<br/>
 **Date**: 12 January 2024 <br/>
 **Subject**: Call for W3C Innovation Day 2024 Session Proposals<br/>
 
@@ -70,7 +69,6 @@ With kind regards,<br/>
 Ian and François
 
 ## Reminder of Call for W3C Innovation Day Session Proposals
-**From**: Ian<br/>
 **Date**: 5 February 2024<br/>
 **Subject**: Reminder of Call for W3C Innovation Day 2024 Session Proposals (before 29 February)<br/>
 
