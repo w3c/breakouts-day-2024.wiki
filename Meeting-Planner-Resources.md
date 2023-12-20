@@ -69,35 +69,28 @@ Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subj
 With kind regards,<br/>
 Ian and François
 
-## Reminder of Call for TPAC Breakouts
+## Reminder of Call for W3C Innovation Day Session Proposals
 **From**: Ian<br/>
-**Date**: 26 July 2023<br/>
-**Subject**: Reminder of Call for TPAC 2023 Breakout Sessions (before 3 September)<br/>
-**To**: chairs@w3.org
+**Date**: 5 February 2024<br/>
+**Subject**: Reminder of Call for W3C Innovation Day 2024 Session Proposals (before 29 February)<br/>
 
-> Other copies of this message:
-> * Ian will also send to Registrants in bcc; include apology for multiple copies.
-> * Marcomm will send to w3c-ac-members
+Copies of this message will be sent as follows:
+* Ian: chairs@w3.org, w3t
+* Marcomm: w3c-ac-members, ab, tag
 
-Dear Chairs / Advisory Committee Representative / TPAC Registrants, 
+Dear Chairs, (ADJUST AS NEEDED)
 
-TPAC 2023 [1] is only about 7 weeks away! If you plan to propose a
-breakout session (for Wednesday, 13 September), please take a moment
-to do so and help generate momentum for the week's agenda. We would like 
-to receive all breakout session proposals no later than 3 September.
+W3C Innovation Day 2024 is about 5 weeks away! If you plan to propose a session (for 12 March), please take a moment to do so. We would like to receive all breakout session proposals no later than 29 February.
 
 To view proposed sessions:<br/>
-   https://github.com/w3c/tpac2023-breakouts/issues
+   https://github.com/w3c/innovation-day-2024/issues
 
-If there are sessions of particular interest to you, we encourage you to
-express support through GitHub emojis.
+If there are sessions of particular interest to you, we encourage you to express support through GitHub emojis.
 
 For information about good practices, proposing a session, and more, see:<br/>
-   https://github.com/w3c/tpac2023-breakouts/
+   https://github.com/w3c/innovation-day-2024/
 
-Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions) with any questions about the organization of TPAC breakouts.
-
-For other questions about TPAC, please write to <[w3t-tpregister@w3.org](mailto:w3t-tpregister@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions)>.
+Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20Innovation%20Day%202024%20Breakout%20sessions) with any questions about the organization of TPAC breakouts.
 
 With kind regards,<br/>
 Ian and François
