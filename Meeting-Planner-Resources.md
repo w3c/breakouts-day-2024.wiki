@@ -14,11 +14,11 @@
   * Announce [Stable schedule available](#stable-schedule-available)
 * 11 March
   * Announce [Reminder about key session actions](#reminder-about-key-session-actions)
-* 11 September: W3C Innovation Day
+* 12 March: W3C Innovation Day
   * Any last-minute changes (e.g., due to late-breaking proposals)
   * Join and watch #innovation-day-help
   * Set up IRC bots
-* 20 September:
+* 19 March:
   * [Post-event thank you and request for minutes](#post-event-thank-you-and-request-for-minutes)
 
 # Communications
