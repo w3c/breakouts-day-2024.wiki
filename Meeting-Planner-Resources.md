@@ -42,7 +42,7 @@ No registration for the event is required. Anyone with a W3C account may partici
 ----------------------
 Sessions
 
-For W3C Innovation Day we are soliciting two kinds of session proposals:
+For this W3C Innovation Day experiment we are soliciting two kinds of session proposals:
 * Deep dives (at most 50 minutes). We plan to schedule deep dive sessions in parallel (ideally, no more than 5 in parallel).
 * Raising awareness (at most 10 minutes). We plan to schedule raising awareness sessions serially in a single plenary session (with no other sessions in parallel). 
 
