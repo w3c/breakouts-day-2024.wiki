@@ -23,60 +23,51 @@
 
 # Communications
 
-## Call for TPAC Breakouts
+## Call for Innovation Day Breakouts
 **From**: Ian<br/>
-**Date**: 28 June 2023<br/>
-**Subject**: Call for TPAC 2023 Breakout Sessions<br/>
-**To**: chairs@w3.org<br/>
-**Cc**: w3t-tpregister@w3.org
+**Date**: 12 January 2024 <br/>
+**Subject**: Call for W3C Innovation Day 2024 Breakout Sessions<br/>
 
-> Other copies of this message:
-> * Ian will also send to Registrants; include apology for multiple copies.
-> * Marcomm will send to w3c-ac-members
+Copies of this message will be sent as follows:
+* Ian: chairs@w3.org, w3t
+* Marcomm: w3c-ac-members, ab, tag
 
-**FOR 2024**: Include call for volunteers to be session buddies for first-time chairs.
+Dear Chairs, (ADJUST AS NEEDED)
 
-Dear Chairs / Advisory Committee Representative, 
+In response to enthusiasm for TPAC breakout sessions, we are happy to announce an
+experiment with a remote breakout session event outside of TPAC. We are calling this
+W3C Innovation Day 2024, which will take place 12 March 2024 (UTC).
 
-We look forward to seeing you soon in Seville for TPAC 2023 [1].
+No registration for the event is required. Anyone with a W3C account may participate.
 
-On Wednesday, 13 September, we will hold our customary "unconference," where TPAC participants determine the agenda and facilitate breakout sessions. These breakout sessions provide opportunities to introduce, discuss, and receive feedback on new topics that fall outside of the boundaries of existing W3C groups.
-
-This year we introduce new features of the unconference day:
-
-* Breakout session chairs may choose either 60-minute or 30-minute slots.
-* Participants will use GitHub to propose, discuss, and update session information. The meeting planners will automatically integrate this GitHub data into the TPAC 2023 site and breakout session calendar [2].
-
-Once again this year:
-
-* All breakout sessions will have both a physical and a virtual component: a room in the event venue with Zoom teleconference support. Zoom information will be available from the TPAC breakout calendar.
-* Breakouts that are public (the default) will be open to anyone to join remotely, free of charge, without a TPAC registration.
-
-This year we have space for more than 50 sessions between 9:30am and 18:30 local time (along with breaks and lunch). 
+----------------------
+Sessions
 
 To view proposed sessions:<br/>
-   https://github.com/w3c/tpac2023-breakouts/issues
+   https://github.com/w3c/innovation-day-2024/issues
 
 Before proposing a session, please see good practices for session chairs and how to propose a session:<br/>
    https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs
 
 To propose a session:<br/>
-   https://github.com/w3c/tpac2023-breakouts/issues/new?assignees=&labels=session&projects=&template=session.yml
+  https://github.com/w3c/innovation-day-2024/issues/new?assignees=&labels=session&projects=&template=session.yml
 
-We would like to receive all breakout session proposals no later than 3 September. 
+----------------------
+Calendar
 
-Once we have scheduled sessions, they will appear in the TPAC breakout calendar:<br/>
-  https://www.w3.org/calendar/tpac2023/breakout-sessions/
+* 12 January 2024: Call for session proposals
+* 29 February: Deadline for proposals
+* 1 March: Draft schedule announced
+* 8 March: Stable schedule announced
+* 12 March: W3C Innovation Day 2024
 
-Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions) with any questions about the organization of TPAC breakouts.
+Once we have scheduled sessions, they will appear in the W3C Innovation Day 2024 breakout calendar:<br/>
+  @@
 
-For other questions about TPAC, please write to <[w3t-tpregister@w3.org](mailto:w3t-tpregister@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions)>.
+Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20Innovation%20Day%20Breakout%20Sessions) with any questions about the organization of TPAC breakouts.
 
 With kind regards,<br/>
 Ian and François
-
-[1] https://www.w3.org/2023/09/TPAC/<br/>
-[2] https://www.w3.org/calendar/tpac2023/breakout-sessions/
 
 ## Reminder of Call for TPAC Breakouts
 **From**: Ian<br/>
