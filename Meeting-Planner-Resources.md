@@ -195,53 +195,51 @@ Please do not share zoom links on social media (to avoid unwanted disruptions).
 With kind regards,<br/>
 Ian and François
 
-## Reminder about Key Breakout Session Actions
+## Reminder about Key W3C Innovation Day Session Actions
 **From**: Ian<br/>
-**Date**: 12 September 2023<br/>
-**Subject**: Reminder about Key Breakout Session Actions<br/>
-**Bcc**: TPAC Breakout Session Chairs (Emails available via breakout repo tool)
+**Date**: 11 March 2024<br/>
+**Subject**: Reminder about Key W3C Innovation Day Session Actions<br/>
+**Bcc**: Session Chairs (Emails available via breakout repo tool)
 
-Dear TPAC Breakout Session Chairs,
+Dear W3C Innovation Day Session Chairs,
 
-Room name, zoom, and other information about your breakout session tomorrow is available in the TPAC breakout calendar:<br/>
-  https://www.w3.org/calendar/tpac2023/breakout-sessions/
+Zoom other information about your session tomorrow is available in the W3C Innovation Day 2024 calendar:<br/>
+  @@
 
-Before your session:
+Before your session, please add to your GitHub session description any links you have to an agenda and/or slides.
 
-* Please add to your GitHub session description any links you have to an agenda and/or slides.
-* If no session Chair will be in-person at TPAC, please let us know by responding privately to this message.
+If you are doing a deep dive session:
+
 * The meeting planners will arrange for minutes bots (zakim and rrsagent) to be up and running in the IRC channel named in your session description before your session starts. You will find there a default agenda (created with agenda+) that you can adjust as needed. For more on Zakim, see:<br/>
 https://www.w3.org/2001/12/zakim-irc-bot.html
 
-During your session, please:
+During your deep dive session, please:
 
 * Start your Zoom session by pushing the "Breakout" entry on the device in your room.
 * Find scribe(s). 
 * Remind people of policies: code of conduct, antitrust guidance, health policies, recording (if applicable).
-* Be attentive to remote participants.
 * Before you adjourn, tell people where the conversation will continue.
-* When you adjourn, please end the Zoom sessions on the device in your room.
 
 For more guidance on running your session (including participation policies), see:<br/>
 https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#running-the-session
 
-If you need help, you'll find us on #tpac-help<br/>
-https://irc.w3.org/?channels=tpac-help
+If you need help, you'll find us on #innovation-day-help<br/>
+https://irc.w3.org/?channels=innovation-day-help
 
 With kind regards,<br/>
 Ian and François
 
-## Post-TPAC thank you and request for minutes 
+## Post-event thank you and request for minutes 
 **From**: Ian<br/>
-**Date**: 20 September 2023<br/>
-**Subject**: TPAC breakouts follow-up<br/>
+**Date**: 19 March 2024<br/>
+**Subject**: W3C Innovation Day follow-up<br/>
 **Bcc**: Session chairs
 
-Dear TPAC Breakout Chairs,
+Dear W3C Innovation Day 2024 Session Chairs,
 
-Thank you for running a TPAC breakout session [1]. We would like to make it easy for the people who participated in your breakout and the broader W3C community to find out how it went. To that end:
+Thank you for running session [1] at this first W3C Innovatino Day. We would like to make it easy for the people who participated in your breakout and the broader W3C community to find out how it went. To that end:
 
-* Please update your session description on GitHub with links to any minutes, notes, slides, or other materials. Alternatively, you can send them to us and we will update your session.
+* Please update the "Meeting Materials" section of your session description on GitHub with links to any minutes, notes, slides, or other materials. Alternatively, you can send them to us and we will update your session.
 
 * Please make sure your meeting materials are publicly available and can be easily archived. Where possible, we will copy meeting materials to w3.org for posterity.
 
@@ -259,4 +257,4 @@ Thank you!
 With kind regards,<br/>
 Ian and François
 
-[1] https://github.com/w3c/tpac2023-breakouts/issues
+[1] https://github.com/w3c/innovation-day-2024/issues
