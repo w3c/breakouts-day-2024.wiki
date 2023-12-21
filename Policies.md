@@ -12,5 +12,4 @@ Members of the W3C Community, specifically:
 
 # Who can participate
 
-Anyone with a W3C account.
-
+Same as above.
