@@ -1,4 +1,4 @@
-Policies for W3C Innovation Day 2024 breakouts are the same as [policies for TPAC breakouts](https://github.com/w3c/tpac-breakouts/wiki/Policies) except where noted below.
+Policies for W3C Breakouts Day 2024 are the same as [policies for TPAC breakouts](https://github.com/w3c/tpac-breakouts/wiki/Policies) except where noted below.
 
 # Who can propose a session
 
