@@ -235,7 +235,7 @@ Ian and François
 
 Dear W3C Breakouts Day 2024 Session Chairs,
 
-Thank you for running session [1] at this first W3C Innovatino Day. We would like to make it easy for the people who participated in your breakout and the broader W3C community to find out how it went. To that end:
+Thank you for running a session [1] at this first W3C Breakouts Day. We would like to make it easy for the people who participated in your breakout and the broader W3C community to find out how it went. To that end:
 
 * Please update the "Meeting Materials" section of your session description on GitHub with links to any minutes, notes, slides, or other materials. Alternatively, you can send them to us and we will update your session.
 
