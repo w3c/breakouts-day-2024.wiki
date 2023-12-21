@@ -27,9 +27,9 @@
 **Date**: 15 January 2024 <br/>
 **Subject**: Call for W3C Breakouts Day 2024 Session Proposals<br/>
 
-Copies of this message will be sent as follows:
-* Ian: chairs@w3.org, w3t
-* Marcomm: w3c-ac-members, ab, tag
+Alex will send copies to
+* w3c-ac-members, chairs@w3.org, w3t, AB, TAG,
+
 
 Dear Chairs, (ADJUST AS NEEDED)
 
@@ -72,15 +72,14 @@ Once we have scheduled sessions, they will appear in the W3C Breakouts Day 2024 
 Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20Breakouts%20Day%20Breakout%20Sessions) with any questions about the organization of TPAC breakouts.
 
 With kind regards,<br/>
-Ian and François
+Alexandra Lacourba
 
 ## Reminder of Call for Breakouts Day Session Proposals
 **Date**: 5 February 2024<br/>
 **Subject**: Reminder of Call for W3C Breakouts Day 2024 Session Proposals (before 29 February)<br/>
 
-Copies of this message will be sent as follows:
-* Ian: chairs@w3.org, w3t
-* Marcomm: w3c-ac-members, ab, tag
+Alex will send copies to
+* w3c-ac-members, chairs@w3.org, w3t, AB, TAG,
 
 Dear Chairs, (ADJUST AS NEEDED)
 
@@ -105,16 +104,14 @@ Calendar
 Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20Breakouts%20Day%202024%20Breakout%20sessions) with any questions about the organization of TPAC breakouts.
 
 With kind regards,<br/>
-Ian and François
+Alexandra Lacourba
 
 ## Second Reminder of Call for Breakouts Day Session Proposals
 **Date**: 26 February 2024<br/>
 **Subject**: Three Days Left to propose a W3C Breakouts Day Session<br/>
-**To**: chairs@w3.org
 
-> Other copies of this message:
-> * Ian will also send to Registrants in bcc; include apology for multiple copies.
-> * Marcomm will send to w3c-ac-members
+Alex will send copies to
+* w3c-ac-members, chairs@w3.org, w3t, AB, TAG,
 
 Dear Chairs / Advisory Committee Representative / TPAC Registrants, 
 
@@ -139,9 +136,10 @@ Calendar
 Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20Breakouts%20Day%202024%20Breakout%20sessions) with any questions about the organization of TPAC breakouts.
 
 With kind regards,<br/>
-Ian and François
+Alexandra Lacourba
 
 ## Draft schedule available
+**From**: Ian
 **Date**: 1 March 2024<br/>
 **Subject**: Draft schedule for W3C Breakouts Day 2024<br/>
 **Bcc**: Session Chairs (Emails available via breakout repo tool)
@@ -173,13 +171,13 @@ With kind regards,<br/>
 Ian and François
 
 ## Stable schedule available
-**From**: Ian<br/>
 **Date**: 8 March 2024<br/>
 **Subject**: Stable schedule for W3C Breakouts Day sessions<br/>
 
-Copies of this message will be sent as follows:
-* Ian: chairs@w3.org, w3t
-* Marcomm: w3c-ac-members, ab, tag
+Alex will send copies to
+* w3c-ac-members, chairs@w3.org, w3t, AB, TAG,
+
+(Ian will send a separate mail to session chairs so they know the stable schedule is available.)
 
 We're pleased to announce a stable schedule for W3C Breakouts Day 2024, available in multiple formats:
 
@@ -193,7 +191,7 @@ which we will update in case of any changes:<br/>
 Please do not share zoom links on social media (to avoid unwanted disruptions).
 
 With kind regards,<br/>
-Ian and François
+Alexandra Lacourba
 
 ## Reminder about Key W3C Breakouts Day Session Actions
 **From**: Ian<br/>
