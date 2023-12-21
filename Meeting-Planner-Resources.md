@@ -1,11 +1,11 @@
 # Calendar 
 
-* 12 January 2024
-  * [Call for Innovation Day Session Proposals](#call-for-innovation-day-session-proposals)
+* 15 January 2024
+  * [Call for Breakouts Day Session Proposals](#call-for-breakouts-day-session-proposals)
 * 5 February
-  * [Reminder of Call for Innovation Day Session Proposals](#reminder-of-call-for-innovation-day-session-proposals)
+  * [Reminder of Call for Breakouts Day Session Proposals](#reminder-of-call-for-breakouts-day-session-proposals)
 * 26 February
-  * [Second Reminder of Call for Innovation Day Session Proposals](#second-reminder-of-call-for-innovation-day-session-proposals)
+  * [Second Reminder of Call for Breakouts Day Session Proposals](#second-reminder-of-call-for-breakouts-day-session-proposals)
 * 29 February
   * Deadline for submitting initial list of proposals.
 * 1 March
@@ -14,18 +14,18 @@
   * Announce [Stable schedule available](#stable-schedule-available)
 * 11 March
   * Announce [Reminder about key session actions](#reminder-about-key-session-actions)
-* 12 March: W3C Innovation Day
+* 12 March: W3C Breakouts Day
   * Any last-minute changes (e.g., due to late-breaking proposals)
-  * Join and watch #innovation-day-help
+  * Join and watch #breakouts-day-help
   * Set up IRC bots
 * 19 March:
   * [Post-event thank you and request for minutes](#post-event-thank-you-and-request-for-minutes)
 
 # Communications
 
-## Call for Innovation Day Session Proposals
-**Date**: 12 January 2024 <br/>
-**Subject**: Call for W3C Innovation Day 2024 Session Proposals<br/>
+## Call for Breakouts Day Session Proposals
+**Date**: 15 January 2024 <br/>
+**Subject**: Call for W3C Breakouts Day 2024 Session Proposals<br/>
 
 Copies of this message will be sent as follows:
 * Ian: chairs@w3.org, w3t
@@ -35,48 +35,48 @@ Dear Chairs, (ADJUST AS NEEDED)
 
 In response to enthusiasm for TPAC breakout sessions, we are happy to announce an
 experiment with a remote breakout session event outside of TPAC. We are calling this
-W3C Innovation Day 2024, which will take place 12 March 2024 (UTC).
+W3C Breakouts Day 2024, which will take place 12 March 2024 (UTC).
 
 No registration for the event is required. Anyone with a W3C account may participate.
 
 ----------------------
 Sessions
 
-For this W3C Innovation Day experiment we are soliciting two kinds of session proposals:
+For this W3C Breakouts Day experiment we are soliciting two kinds of session proposals:
 * Deep dives (at most 50 minutes). We plan to schedule deep dive sessions in parallel (ideally, no more than 5 in parallel).
 * Raising awareness (at most 10 minutes). We plan to schedule raising awareness sessions serially in a single plenary session (with no other sessions in parallel). 
 
 The template for proposing a session will prompt you to pick one of the two types.
 
 To view proposed sessions:<br/>
-   https://github.com/w3c/innovation-day-2024/issues
+   https://github.com/w3c/breakouts-day-2024/issues
 
 Before proposing a session, please see good practices for session chairs and how to propose a session:<br/>
    https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs
 
 To propose a session:<br/>
-  https://github.com/w3c/innovation-day-2024/issues/new?assignees=&labels=session&projects=&template=session.yml
+  https://github.com/w3c/breakouts-day-2024/issues/new?assignees=&labels=session&projects=&template=session.yml
 
 ----------------------
 Calendar
 
-* 12 January 2024: Call for session proposals
+* 15 January 2024: Call for session proposals
 * 29 February: Deadline for proposals
 * 1 March: Draft schedule announced
 * 8 March: Stable schedule announced
-* 12 March: W3C Innovation Day 2024
+* 12 March: W3C Breakouts Day 2024
 
-Once we have scheduled sessions, they will appear in the W3C Innovation Day 2024 breakout calendar:<br/>
+Once we have scheduled sessions, they will appear in the W3C Breakouts Day 2024 breakout calendar:<br/>
   @@
 
-Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20Innovation%20Day%20Breakout%20Sessions) with any questions about the organization of TPAC breakouts.
+Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20Breakouts%20Day%20Breakout%20Sessions) with any questions about the organization of TPAC breakouts.
 
 With kind regards,<br/>
 Ian and François
 
-## Reminder of Call for Innovation Day Session Proposals
+## Reminder of Call for Breakouts Day Session Proposals
 **Date**: 5 February 2024<br/>
-**Subject**: Reminder of Call for W3C Innovation Day 2024 Session Proposals (before 29 February)<br/>
+**Subject**: Reminder of Call for W3C Breakouts Day 2024 Session Proposals (before 29 February)<br/>
 
 Copies of this message will be sent as follows:
 * Ian: chairs@w3.org, w3t
@@ -84,15 +84,15 @@ Copies of this message will be sent as follows:
 
 Dear Chairs, (ADJUST AS NEEDED)
 
-W3C Innovation Day 2024 is about 5 weeks away! If you plan to propose a session (for 12 March), please take a moment to do so. We would like to receive all breakout session proposals no later than 29 February.
+W3C Breakouts Day 2024 is about 5 weeks away! If you plan to propose a session (for 12 March), please take a moment to do so. We would like to receive all breakout session proposals no later than 29 February.
 
 To view proposed sessions:<br/>
-   https://github.com/w3c/innovation-day-2024/issues
+   https://github.com/w3c/breakouts-day-2024/issues
 
 If there are sessions of particular interest to you, we encourage you to express support through GitHub emojis.
 
 For information about good practices, proposing a session, and more, see:<br/>
-   https://github.com/w3c/innovation-day-2024/
+   https://github.com/w3c/breakouts-day-2024/
 
 ----------------------
 Calendar
@@ -100,16 +100,16 @@ Calendar
 * 29 February: Deadline for proposals
 * 1 March: Draft schedule announced
 * 8 March: Stable schedule announced
-* 12 March: W3C Innovation Day 2024
+* 12 March: W3C Breakouts Day 2024
 
-Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20Innovation%20Day%202024%20Breakout%20sessions) with any questions about the organization of TPAC breakouts.
+Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20Breakouts%20Day%202024%20Breakout%20sessions) with any questions about the organization of TPAC breakouts.
 
 With kind regards,<br/>
 Ian and François
 
-## Second Reminder of Call for Innovation Day Session Proposals
+## Second Reminder of Call for Breakouts Day Session Proposals
 **Date**: 26 February 2024<br/>
-**Subject**: Three Days Left to propose a W3C Innovation Day Session<br/>
+**Subject**: Three Days Left to propose a W3C Breakouts Day Session<br/>
 **To**: chairs@w3.org
 
 > Other copies of this message:
@@ -121,12 +121,12 @@ Dear Chairs / Advisory Committee Representative / TPAC Registrants,
 TPAC 2023 [1] is just 2 weeks away! If you plan to propose a breakout session (for 12 March), please do so before 29 February.
 
 We have already received N proposals:<br/>
-  https://github.com/w3c/innovation-day-2024/issues
+  https://github.com/w3c/breakouts-day-2024/issues
 
 If any of those sessions are of particular interest to you, we encourage you to express support through GitHub emojis.
 
 For information about good practices, proposing a session, and more, see:<br/>
-  https://github.com/w3c/innovation-day-2024
+  https://github.com/w3c/breakouts-day-2024
 
 ----------------------
 Calendar
@@ -134,21 +134,21 @@ Calendar
 * 29 February: Deadline for proposals
 * 1 March: Draft schedule announced
 * 8 March: Stable schedule announced
-* 12 March: W3C Innovation Day 2024
+* 12 March: W3C Breakouts Day 2024
 
-Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20Innovation%20Day%202024%20Breakout%20sessions) with any questions about the organization of TPAC breakouts.
+Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20Breakouts%20Day%202024%20Breakout%20sessions) with any questions about the organization of TPAC breakouts.
 
 With kind regards,<br/>
 Ian and François
 
 ## Draft schedule available
 **Date**: 1 March 2024<br/>
-**Subject**: Draft schedule for W3C Innovation Day 2024<br/>
+**Subject**: Draft schedule for W3C Breakouts Day 2024<br/>
 **Bcc**: Session Chairs (Emails available via breakout repo tool)
 
 Dear TPAC Breakout Session Chairs,
 
-We're pleased to announce a DRAFT schedule for W3C Innovation Day 2024 sessions, available in multiple formats:
+We're pleased to announce a DRAFT schedule for W3C Breakouts Day 2024 sessions, available in multiple formats:
 
 * Summary (as a grid in wide screens): @@
 * Detailed listing: @@ 
@@ -165,7 +165,7 @@ Calendar
 
 * 8 March: Stable schedule announced
 * 11 March: Announcement with reminder of key actions during your session
-* 12 March: W3C Innovation Day 2024
+* 12 March: W3C Breakouts Day 2024
 
 Thanks again for leading a session!
 
@@ -175,18 +175,18 @@ Ian and François
 ## Stable schedule available
 **From**: Ian<br/>
 **Date**: 8 March 2024<br/>
-**Subject**: Stable schedule for W3C Innovation Day sessions<br/>
+**Subject**: Stable schedule for W3C Breakouts Day sessions<br/>
 
 Copies of this message will be sent as follows:
 * Ian: chairs@w3.org, w3t
 * Marcomm: w3c-ac-members, ab, tag
 
-We're pleased to announce a stable schedule for W3C Innovation Day 2024, available in multiple formats:
+We're pleased to announce a stable schedule for W3C Breakouts Day 2024, available in multiple formats:
 
 * Summary (alphabetical order or grid format depending on browser window width): @@
 * Detailed listing: @@
 
-For session details (including room name and zoom information), please subscribe to the W3C Innovation Day 2024 calendar,
+For session details (including room name and zoom information), please subscribe to the W3C Breakouts Day 2024 calendar,
 which we will update in case of any changes:<br/>
   @@
 
@@ -195,15 +195,15 @@ Please do not share zoom links on social media (to avoid unwanted disruptions).
 With kind regards,<br/>
 Ian and François
 
-## Reminder about Key W3C Innovation Day Session Actions
+## Reminder about Key W3C Breakouts Day Session Actions
 **From**: Ian<br/>
 **Date**: 11 March 2024<br/>
-**Subject**: Reminder about Key W3C Innovation Day Session Actions<br/>
+**Subject**: Reminder about Key W3C Breakouts Day Session Actions<br/>
 **Bcc**: Session Chairs (Emails available via breakout repo tool)
 
-Dear W3C Innovation Day Session Chairs,
+Dear W3C Breakouts Day Session Chairs,
 
-Zoom other information about your session tomorrow is available in the W3C Innovation Day 2024 calendar:<br/>
+Zoom other information about your session tomorrow is available in the W3C Breakouts Day 2024 calendar:<br/>
   @@
 
 Before your session, please add to your GitHub session description any links you have to an agenda and/or slides.
@@ -223,8 +223,8 @@ During your deep dive session, please:
 For more guidance on running your session (including participation policies), see:<br/>
 https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#running-the-session
 
-If you need help, you'll find us on #innovation-day-help<br/>
-https://irc.w3.org/?channels=innovation-day-help
+If you need help, you'll find us on #breakouts-day-help<br/>
+https://irc.w3.org/?channels=breakouts-day-help
 
 With kind regards,<br/>
 Ian and François
@@ -232,10 +232,10 @@ Ian and François
 ## Post-event thank you and request for minutes 
 **From**: Ian<br/>
 **Date**: 19 March 2024<br/>
-**Subject**: W3C Innovation Day follow-up<br/>
+**Subject**: W3C Breakouts Day follow-up<br/>
 **Bcc**: Session chairs
 
-Dear W3C Innovation Day 2024 Session Chairs,
+Dear W3C Breakouts Day 2024 Session Chairs,
 
 Thank you for running session [1] at this first W3C Innovatino Day. We would like to make it easy for the people who participated in your breakout and the broader W3C community to find out how it went. To that end:
 
@@ -257,4 +257,4 @@ Thank you!
 With kind regards,<br/>
 Ian and François
 
-[1] https://github.com/w3c/innovation-day-2024/issues
+[1] https://github.com/w3c/breakouts-day-2024/issues
