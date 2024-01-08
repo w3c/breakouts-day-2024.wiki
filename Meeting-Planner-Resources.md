@@ -29,6 +29,7 @@
 
 Alex will send copies to
 * w3c-ac-members, chairs@w3.org, w3t, AB, TAG,
+* Please cc ij@w3.org, fd@w3.org in all email so we see replies.
 
 
 Dear Chairs, (ADJUST AS NEEDED)
@@ -80,6 +81,7 @@ Alexandra Lacourba
 
 Alex will send copies to
 * w3c-ac-members, chairs@w3.org, w3t, AB, TAG,
+* Please cc ij@w3.org, fd@w3.org in all email so we see replies.
 
 Dear Chairs, (ADJUST AS NEEDED)
 
@@ -112,6 +114,7 @@ Alexandra Lacourba
 
 Alex will send copies to
 * w3c-ac-members, chairs@w3.org, w3t, AB, TAG,
+* Please cc ij@w3.org, fd@w3.org in all email so we see replies.
 
 Dear Chairs / Advisory Committee Representative
 
@@ -176,6 +179,7 @@ Ian and François
 
 Alex will send copies to
 * w3c-ac-members, chairs@w3.org, w3t, AB, TAG,
+* Please cc ij@w3.org, fd@w3.org in all email so we see replies.
 
 (Ian will send a separate mail to session chairs so they know the stable schedule is available.)
 
