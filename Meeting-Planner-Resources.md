@@ -68,7 +68,7 @@ Calendar
 * 12 March: W3C Breakouts Day 2024
 
 Once we have scheduled sessions, they will appear in the W3C Breakouts Day 2024 breakout calendar:<br/>
-  @@
+  https://www.w3.org/calendar/breakouts-day-2024/
 
 Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20Breakouts%20Day%20Breakout%20Sessions) with any questions about the organization of the event.
 
@@ -189,7 +189,7 @@ We're pleased to announce a stable schedule for W3C Breakouts Day 2024, availabl
 * Detailed listing: @@
 
 For session details (including room name and zoom information), please subscribe to the W3C Breakouts Day 2024 calendar, which we will update in case of any changes:<br/>
-  @@
+  https://www.w3.org/calendar/breakouts-day-2024/
 
 Please do not share zoom links on social media (to avoid unwanted disruptions).
 
@@ -205,7 +205,7 @@ Alexandra Lacourba
 Dear W3C Breakouts Day Session Chairs,
 
 Zoom other information about your session tomorrow is available in the W3C Breakouts Day 2024 calendar:<br/>
-  @@
+  https://www.w3.org/calendar/breakouts-day-2024/
 
 Before your session, please add to your GitHub session description any links you have to an agenda and/or slides.
 
