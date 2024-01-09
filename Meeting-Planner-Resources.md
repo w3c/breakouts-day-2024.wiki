@@ -188,8 +188,7 @@ We're pleased to announce a stable schedule for W3C Breakouts Day 2024, availabl
 * Summary (alphabetical order or grid format depending on browser window width): @@
 * Detailed listing: @@
 
-For session details (including room name and zoom information), please subscribe to the W3C Breakouts Day 2024 calendar,
-which we will update in case of any changes:<br/>
+For session details (including room name and zoom information), please subscribe to the W3C Breakouts Day 2024 calendar, which we will update in case of any changes:<br/>
   @@
 
 Please do not share zoom links on social media (to avoid unwanted disruptions).
@@ -210,12 +209,12 @@ Zoom other information about your session tomorrow is available in the W3C Break
 
 Before your session, please add to your GitHub session description any links you have to an agenda and/or slides.
 
-If you are doing a deep dive session:
+If you are doing a breakout (deep dive) session:
 
 * The meeting planners will arrange for minutes bots (zakim and rrsagent) to be up and running in the IRC channel named in your session description before your session starts. You will find there a default agenda (created with agenda+) that you can adjust as needed. For more on Zakim, see:<br/>
 https://www.w3.org/2001/12/zakim-irc-bot.html
 
-During your deep dive session, please:
+During your breakout session, please:
 
 * Start your Zoom session by pushing the "Breakout" entry on the device in your room.
 * Find scribe(s). 
