@@ -85,7 +85,7 @@ Alex will send copies to
 
 Dear Chairs, (ADJUST AS NEEDED)
 
-W3C Breakouts Day 2024 is about 5 weeks away! If you plan to propose a session (for 12 March), please take a moment to do so. We would like to receive all breakout session proposals no later than 29 February.
+W3C Breakouts Day 2024 is about 5 weeks away! If you plan to propose a session (for 12 March), please take a moment to do so. We would like to receive all session proposals no later than 29 February.
 
 To view proposed sessions:<br/>
    https://github.com/w3c/breakouts-day-2024/issues
