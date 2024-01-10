@@ -38,7 +38,7 @@ In response to enthusiasm for TPAC breakout sessions, we are happy to announce a
 experiment with a remote breakout session event outside of TPAC. We are calling this
 W3C Breakouts Day 2024, which will take place 12 March 2024 (UTC).
 
-No registration for the event is required. Anyone with a W3C account may participate.
+No registration for the event is required. Anyone with a W3C account may participate, including non-Members. W3C Members may invite guests (with W3C accounts) to participate.
 
 ----------------------
 Sessions
@@ -46,6 +46,15 @@ Sessions
 For this W3C Breakouts Day experiment we are soliciting two kinds of session proposals:
 * Breakout (for deep dives, smaller group, at most 50 minutes). We plan to schedule breakout sessions in parallel (ideally, no more than 5 in parallel).
 * Plenary (for raising awareness, large group, at most 10 minutes). We plan to schedule plenary sessions serially in a single plenary session (with no other sessions in parallel). 
+
+Sessions may be proposed by:
+
+* Participants in a W3C Working, Interest, Business or Community Group
+* W3C Member Advisory Committee Representatives
+* Participants on the Board of Directors, Advisory Board and the Technical Architecture Group
+* Employees of a W3C member organization
+* W3C Evangelists
+* W3C staff or W3C Chapters staff
 
 The template for proposing a session will prompt you to pick one of the two types.
 
