@@ -47,15 +47,6 @@ For this W3C Breakouts Day experiment we are soliciting two kinds of session pro
 * Breakout (for deep dives, smaller group, at most 50 minutes). We plan to schedule breakout sessions in parallel (ideally, no more than 5 in parallel).
 * Plenary (for raising awareness, large group, at most 10 minutes). We plan to schedule plenary sessions back to back within a single hour, with no other sessions in parallel. (If we receive many plenary proposals, we will schedule additional plenary slots.) The template for proposing a session will prompt you to pick one of the two types.
 
-Sessions may be proposed by:
-
-* Participants in a W3C Working, Interest, Business or Community Group
-* W3C Member Advisory Committee Representatives
-* Participants on the Board of Directors, Advisory Board and the Technical Architecture Group
-* Employees of a W3C member organization
-* W3C Evangelists
-* W3C staff or W3C Chapters staff
-
 To view proposed sessions:<br/>
    https://github.com/w3c/breakouts-day-2024/issues
 
@@ -64,6 +55,9 @@ Before proposing a session, please see good practices for session chairs and how
 
 To propose a session:<br/>
   https://github.com/w3c/breakouts-day-2024/issues/new?assignees=&labels=session&projects=&template=session.yml
+
+For more information about W3C Breakouts Day 2024 (including who may propose a session, time slots, etc.), see:<br/>
+  https://github.com/w3c/breakouts-day-2024/
 
 ----------------------
 Calendar
@@ -76,9 +70,6 @@ Calendar
 
 Once we have scheduled sessions, they will appear in the W3C Breakouts Day 2024 breakout calendar:<br/>
   https://www.w3.org/calendar/breakouts-day-2024/
-
-For more information about W3C Breakouts Day 2024 (including time slots), see:<br/>
-  https://github.com/w3c/breakouts-day-2024/
 
 Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20Breakouts%20Day%20Breakout%20Sessions) with any questions about the organization of the event.
 
