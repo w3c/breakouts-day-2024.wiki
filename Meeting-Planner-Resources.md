@@ -79,6 +79,9 @@ Calendar
 Once we have scheduled sessions, they will appear in the W3C Breakouts Day 2024 breakout calendar:<br/>
   https://www.w3.org/calendar/breakouts-day-2024/
 
+For more information about W3C Breakouts Day 2024 (including time slots), see:<br/>
+  https://github.com/w3c/breakouts-day-2024/
+
 Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20Breakouts%20Day%20Breakout%20Sessions) with any questions about the organization of the event.
 
 With kind regards,<br/>
