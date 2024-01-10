@@ -39,8 +39,9 @@ experiment with a remote breakout session event outside of TPAC. We are calling 
 W3C Breakouts Day 2024, which will take place 12 March 2024 (UTC).
 
 No registration for the event is required. Anyone with a W3C account may participate, including non-Members. W3C Members may invite guests (with W3C accounts) to participate.
-
+<pre>
 ----------------------
+</pre>
 Sessions
 
 For this W3C Breakouts Day experiment we are soliciting two kinds of session proposals:
