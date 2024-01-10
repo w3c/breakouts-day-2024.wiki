@@ -45,7 +45,7 @@ Sessions
 
 For this W3C Breakouts Day experiment we are soliciting two kinds of session proposals:
 * Breakout (for deep dives, smaller group, at most 50 minutes). We plan to schedule breakout sessions in parallel (ideally, no more than 5 in parallel).
-* Plenary (for raising awareness, large group, at most 10 minutes). We plan to schedule plenary sessions back to back within a single hour, with no other sessions in parallel. (If we receive many plenary proposals, we will schedule additional plenary slots.)
+* Plenary (for raising awareness, large group, at most 10 minutes). We plan to schedule plenary sessions back to back within a single hour, with no other sessions in parallel. (If we receive many plenary proposals, we will schedule additional plenary slots.) The template for proposing a session will prompt you to pick one of the two types.
 
 Sessions may be proposed by:
 
@@ -55,8 +55,6 @@ Sessions may be proposed by:
 * Employees of a W3C member organization
 * W3C Evangelists
 * W3C staff or W3C Chapters staff
-
-The template for proposing a session will prompt you to pick one of the two types.
 
 To view proposed sessions:<br/>
    https://github.com/w3c/breakouts-day-2024/issues
