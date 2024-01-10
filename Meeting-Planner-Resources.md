@@ -27,10 +27,10 @@
 **Date**: 15 January 2024 <br/>
 **Subject**: Call for W3C Breakouts Day 2024 Session Proposals<br/>
 
-Alex will send copies to
-* w3c-ac-members, chairs@w3.org, w3t, AB, TAG,
-* Please cc ij@w3.org, fd@w3.org in all email so we see replies.
-
+> [!Note]
+> Alex will send copies to
+> * w3c-ac-members, chairs@w3.org, w3t, AB, TAG,
+> * Please cc ij@w3.org, fd@w3.org in all email so we see replies.
 
 Dear Chairs, (ADJUST AS NEEDED)
 
