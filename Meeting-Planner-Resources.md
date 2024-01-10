@@ -62,7 +62,6 @@ For more information about W3C Breakouts Day 2024 (including who may propose a s
 ----------------------
 Calendar
 
-* 15 January 2024: Call for session proposals
 * 29 February: Deadline for proposals
 * 1 March: Draft schedule announced
 * 8 March: Stable schedule announced
