@@ -40,7 +40,7 @@ W3C Breakouts Day 2024, which will take place 12 March 2024 (UTC).
 
 No registration for the event is required. Anyone with a W3C account may participate, including non-Members. W3C Members may invite guests (with W3C accounts) to participate.
 
-\-\-\-
+\-\-\-\-\-\-\-\-<br/>
 Sessions
 
 For this W3C Breakouts Day experiment we are soliciting two kinds of session proposals:
@@ -59,7 +59,7 @@ To propose a session:<br/>
 For more information about W3C Breakouts Day 2024 (including who may propose a session, time slots, etc.), see:<br/>
   https://github.com/w3c/breakouts-day-2024/
 
-----------------------
+\-\-\-\-\-\-\-\-<br/>
 Calendar
 
 * 29 February: Deadline for proposals
