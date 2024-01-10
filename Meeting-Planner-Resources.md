@@ -95,7 +95,7 @@ If there are sessions of particular interest to you, we encourage you to express
 For information about good practices, proposing a session, and more, see:<br/>
    https://github.com/w3c/breakouts-day-2024/
 
-----------------------
+\-\-\-\-\-\-\-\-<br/>
 Calendar
 
 * 29 February: Deadline for proposals
@@ -128,7 +128,7 @@ If any of those sessions are of particular interest to you, we encourage you to 
 For information about good practices, proposing a session, and more, see:<br/>
   https://github.com/w3c/breakouts-day-2024
 
-----------------------
+\-\-\-\-\-\-\-\-<br/>
 Calendar
 
 * 29 February: Deadline for proposals
@@ -161,7 +161,7 @@ By 12 March, please:
    https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#preparation-for-the-session
  * Add agenda information (or a link to the agenda) to your GitHub session description.
 
-----------------------
+\-\-\-\-\-\-\-\-<br/>
 Calendar
 
 * 8 March: Stable schedule announced
