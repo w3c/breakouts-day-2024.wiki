@@ -92,6 +92,9 @@ To view proposed sessions:<br/>
 
 If there are sessions of particular interest to you, we encourage you to express support through GitHub emojis.
 
+To propose a session:<br/>
+https://github.com/w3c/breakouts-day-2024/issues/new?assignees=&labels=session&projects=&template=session.yml
+
 For information about good practices, proposing a session, and more, see:<br/>
    https://github.com/w3c/breakouts-day-2024/
 
