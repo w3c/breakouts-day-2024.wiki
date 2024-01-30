@@ -10,9 +10,9 @@
   * Deadline for submitting initial list of proposals.
 * 1 March
   * Announce [Draft schedule available](#draft-schedule-available)
+  * Set up Zoom rooms and add to repo.
 * 8 March
   * Announce [Stable schedule available](#stable-schedule-available)
-  * Set up Zoom rooms and add to repo.
 * 11 March
   * Announce [Reminder about key session actions](#reminder-about-key-session-actions)
 * 12 March: W3C Breakouts Day
