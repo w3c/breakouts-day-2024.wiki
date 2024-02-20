@@ -124,7 +124,7 @@ Dear Chairs / Advisory Committee Representative
 
 W3C Breakouts Day 2024 is just 2 weeks away! If you plan to propose a breakout session (for 12 March), please do so before 29 February.
 
-We have already received @@ADD NUMBER HERE@@ proposals:<br/>
+We have already received 5 proposals:<br/>
   https://github.com/w3c/breakouts-day-2024/issues
 
 If any of those sessions are of particular interest to you, we encourage you to express support through GitHub emojis.
