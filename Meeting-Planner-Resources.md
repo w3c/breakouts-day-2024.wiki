@@ -146,7 +146,7 @@ With kind regards,<br/>
 Alexandra Lacourba
 
 ## Draft schedule available
-**From**: Ian
+**From**: Ian<br/>
 **Date**: 1 March 2024<br/>
 **Subject**: Draft schedule for W3C Breakouts Day 2024<br/>
 **Bcc**: Session Chairs (Emails available via breakout repo tool)
