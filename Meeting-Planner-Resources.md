@@ -158,6 +158,9 @@ We're pleased to announce a DRAFT schedule for W3C Breakouts Day 2024 sessions, 
 * Summary (alphabetical order or grid format depending on browser window width): https://www.w3.org/2024/03/breakouts-day-2024/#schedule
 * Detailed listing: https://www.w3.org/2024/03/breakouts-day-2024/
 
+We will also publish the schedule using the W3C calendar:<br/>
+ https://www.w3.org/calendar/breakouts-day-2024/
+
 By 8 March (and as soon as you can), please check the slot(s) assigned for your session. If you cannot live with it, please let us know.
 
 By 12 March, please:
