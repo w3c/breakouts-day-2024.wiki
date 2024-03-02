@@ -163,7 +163,7 @@ We will also publish the schedule using the W3C calendar:<br/>
 
 By 8 March (and as soon as you can), please check the slot(s) assigned for your session. If you cannot live with it, please let us know.
 
-By 12 March, please:
+By 12 March (the day of the event), please:
  * Prepare for your session:<br/>
    https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#preparation-for-the-session
  * Add agenda information (or a link to the agenda) to your GitHub session description.
