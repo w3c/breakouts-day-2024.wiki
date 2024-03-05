@@ -185,7 +185,7 @@ Ian and François
 
 ## Stable schedule available
 **Date**: 8 March 2024<br/>
-**Subject**: Stable schedule for W3C Breakouts Day sessions<br/>
+**Subject**: Stable schedule for W3C Breakouts Day sessions on 12 March<br/>
 
 Alex will send copies to
 * w3c-ac-members, chairs@w3.org, w3t, AB, TAG,
@@ -194,7 +194,7 @@ Alex will send copies to
 
 Dear Chairs / Advisory Committee Representative
 
-IMPORTANT FOR NORTH AMERICA: Breakouts day sessions are scheduled from 13:00-15:00 UTC and 21:00-23:00 UTC. Please note carefully the impact of Daylight Savings Time on your schedule.
+IMPORTANT FOR NORTH AMERICA: Breakouts day sessions are scheduled on 12 March from 13:00-15:00 UTC and 21:00-23:00 UTC. Please note carefully the impact of Daylight Savings Time on your schedule.
 
 We're pleased to announce a stable schedule for W3C Breakouts Day 2024, available in multiple formats:
 
