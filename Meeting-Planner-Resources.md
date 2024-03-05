@@ -190,8 +190,11 @@ Ian and François
 Alex will send copies to
 * w3c-ac-members, chairs@w3.org, w3t, AB, TAG,
 * Please cc ij@w3.org, fd@w3.org in all email so we see replies.
+* (Ian will send a separate mail to session chairs so they know the stable schedule is available.)
 
-(Ian will send a separate mail to session chairs so they know the stable schedule is available.)
+Dear Chairs / Advisory Committee Representative
+
+IMPORTANT FOR NORTH AMERICA: Breakouts day sessions are scheduled from 13:00-15:00 UTC and 21:00-23:00 UTC. Please note carefully the impact of Daylight Savings Time on your schedule.
 
 We're pleased to announce a stable schedule for W3C Breakouts Day 2024, available in multiple formats:
 
