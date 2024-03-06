@@ -220,18 +220,17 @@ Dear W3C Breakouts Day Session Chairs,
 Zoom other information about your session tomorrow is available in the W3C Breakouts Day 2024 calendar:<br/>
   https://www.w3.org/calendar/breakouts-day-2024/
 
-Before your session, please add to your GitHub session description any agenda information (inline or link) and/or slides.
+Before your session, please add to your GitHub session description any agenda information (inline or link) and/or slides. For instructions on how to edit a session description, see:<br/>
+  https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#how-to-update-a-session-description
 
-If you are doing a breakout (deep dive) session:
-
-* The meeting planners will arrange for minutes bots (zakim and rrsagent) to be up and running in the IRC channel named in your session description before your session starts. You will find there a default agenda (created with agenda+) that you can adjust as needed. For more on Zakim, see:<br/>
+The meeting planners will arrange for minutes bots (zakim and rrsagent) to be up and running in the IRC channel named in your session description before your session starts. You will find there a default agenda (created with agenda+) that you can adjust as needed. For more on Zakim, see:<br/>
 https://www.w3.org/2001/12/zakim-irc-bot.html
 
 During your breakout session, please:
 
 * Start your Zoom session by pushing the "Breakout" entry on the device in your room.
 * Find scribe(s). 
-* Remind people of policies: code of conduct, antitrust guidance, health policies, recording (if applicable).
+* Remind people of policies: code of conduct, antitrust guidance, recording (if applicable).
 * Before you adjourn, tell people where the conversation will continue.
 
 For more guidance on running your session (including participation policies), see:<br/>
