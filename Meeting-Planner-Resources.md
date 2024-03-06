@@ -220,7 +220,7 @@ Dear W3C Breakouts Day Session Chairs,
 Zoom other information about your session tomorrow is available in the W3C Breakouts Day 2024 calendar:<br/>
   https://www.w3.org/calendar/breakouts-day-2024/
 
-Before your session, please add to your GitHub session description any links you have to an agenda and/or slides.
+Before your session, please add to your GitHub session description any agenda information (inline or link) and/or slides.
 
 If you are doing a breakout (deep dive) session:
 
