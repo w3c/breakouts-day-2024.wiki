@@ -2,8 +2,10 @@
 
 The following are initial time slots:
 
-* [1-3pm UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2024&month=3&day=12&hour=13&min=0&sec=0&p1=1440&p2=64&p3=43&p4=248&p5=111&p6=33&p7=195&p8=152) (6am PT / 9am ET / 2pm CET / 9pm Beijing / 10pm Tokyo / midnight Melbourne)
-* [9-11pm UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2024&month=3&day=12&hour=21&min=0&sec=0&p1=1440&p2=64&p3=43&p4=248&p5=111&p6=33&p7=195&p8=152) (2pm PT / 5pm ET / 5am Beijing / 6am Tokyo / 10pm CET / 8am Melbourne)
+* [1-2pm UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2024&month=3&day=12&hour=13&min=0&sec=0&p1=1440&p2=64&p3=43&p4=248&p5=111&p6=33&p7=195&p8=152) (6am PT / 9am ET / 2pm CET / 9pm Beijing / 10pm Tokyo / midnight Melbourne)
+* [2-3pm UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2024&month=3&day=12&hour=14&min=0&sec=0&p1=1440&p2=64&p3=43&p4=248&p5=111&p6=33&p7=195&p8=152) (7am PT / 10am ET / 3pm CET / 4pm Beijing / 11pm Tokyo / midnight Melbourne)
+* [9-10pm UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2024&month=3&day=12&hour=21&min=0&sec=0&p1=1440&p2=64&p3=43&p4=248&p5=111&p6=33&p7=195&p8=152) (2pm PT / 5pm ET / 5am Beijing / 6am Tokyo / 10pm CET / 8am Melbourne)
+* [10-11pm UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2024&month=3&day=12&hour=22&min=0&sec=0&p1=1440&p2=64&p3=43&p4=248&p5=111&p6=33&p7=195&p8=152) (3pm PT / 6pm ET / 6am Beijing / 7am Tokyo / 11pm CET / 9am Melbourne)
 
 >[!Note]
 > If we receive a large number of session proposals, we may allow more parallel breakouts, add another slot, or schedule more breakout events.
