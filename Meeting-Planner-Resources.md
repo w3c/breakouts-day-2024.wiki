@@ -233,6 +233,11 @@ During your breakout session, please:
 * Endeavor to keep the session to 50 minutes.
 * Before you adjourn, tell people where the conversation will continue.
 
+As a reminder, if you plan to record the session, it is a goal that only presentations be recorded, not discussion. Please see our recording policy for more information:<br/>
+   https://github.com/w3c/tpac-breakouts/wiki/Policies#recording-sessions
+
+In addition, if you plan to record part of the session, you will need a Zoom host key to do so. Please reach out to either of us directly for the key. 
+
 For more guidance on running your session (including participation policies), see:<br/>
 https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#running-the-session
 
