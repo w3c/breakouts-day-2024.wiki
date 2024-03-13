@@ -255,9 +255,16 @@ Ian and François
 
 Dear W3C Breakouts Day 2024 Session Chairs,
 
-Thank you for running a session [1] at this first W3C Breakouts Day. We would like to make it easy for the people who participated in your breakout and the broader W3C community to find out how it went. To that end:
+Thank you for running a session [1] at this first W3C Breakouts Day. We have one question and a request:
 
-* Please update the "Meeting Materials" section of your session description on GitHub with links to any minutes, notes, slides, or other materials. Alternatively, you can send them to us and we will update your session. For instructions on how to edit a session description, see:<br/>
+1) Did you think the experiment was worthwhile?
+2) Would you share with us a short summary (e.g., 1 paragraph) of what you got from the discussion? We would like to compile the views from the session chairs into a public report of the breakouts day. 
+
+We would also like to make it easy for the people who participated in your breakout and the broader W3C community to find out how it went. To that end:
+
+* If you used IRC for minutes, we have added a link to them from your session description. 
+
+* Please update the "Meeting Materials" section of your session description on GitHub with links to any other minutes, notes, slides, or meeting materials. Alternatively, you can send them to us and we will update your session. For instructions on how to edit a session description, see:<br/>
   https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#how-to-update-a-session-description
 
 * Please make sure your meeting materials are publicly available and can be easily archived. Where possible, we will copy meeting materials to w3.org for posterity.
