@@ -9,7 +9,8 @@
 * 29 February
   * Deadline for submitting initial list of proposals.
 * 1 March
-  * Announce [Draft schedule available](#draft-schedule-available)
+  * Announce [Draft schedule available](#draft-schedule-available) to session proponents
+  * TODO next time: Announce to team as well.
 * 8 March
   * Set up Zoom rooms and add to repo.
   * Announce [Stable schedule available](#stable-schedule-available)
