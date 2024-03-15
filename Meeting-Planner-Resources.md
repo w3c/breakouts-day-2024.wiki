@@ -14,6 +14,7 @@
 * 8 March
   * Set up Zoom rooms and add to repo.
   * Announce [Stable schedule available](#stable-schedule-available)
+  * Reach out to Team to ask them to sign up for sessions.
 * 11 March
   * Announce [Reminder about key session actions](#reminder-about-key-session-actions)
 * 12 March: W3C Breakouts Day
