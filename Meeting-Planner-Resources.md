@@ -260,7 +260,7 @@ Dear W3C Breakouts Day 2024 Session Chairs,
 Thank you for running a session [1] at this first W3C Breakouts Day. We have one question and a request:
 
 1) Did you think the experiment was worthwhile?
-2) Would you share with us a short summary (e.g., 1 paragraph) of what you got from the discussion? We would like to compile the views from the session chairs into a public report of the breakouts day. 
+2) Would you share with us a short summary (e.g., 1 paragraph) of what you got from the discussion? We would like to compile the views from the session chairs into a public report of the breakouts day. If you can do so, please add your summary to the discussion thread for your issue on GitHub [1].
 
 We would also like to make it easy for the people who participated in your breakout and the broader W3C community to find out how it went. To that end:
 
