@@ -278,7 +278,7 @@ In addition, we would also like to make it easy for the people who participated 
 
 * Please **do not close** the issue associated with your session!
 
-We also welcome feedback on your experience organizing and running a breakout session so that we may continue to improve TPAC.
+We also welcome feedback on your experience organizing and running a breakout session so that we may continue to improve.
 
 Thank you!
 
